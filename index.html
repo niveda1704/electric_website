@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenCharge EV Station - Fast & Smart Charging</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>⚡ GreenCharge EV Station</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text reveal">
+            <h2>Fast & Smart EV Charging</h2>
+            <p>
+                Charge your electric vehicle with eco-friendly,
+                high-speed charging stations available across India.
+                Enjoy safe, reliable, and affordable charging anytime.
+            </p>
+            <div class="hero-buttons">
+                <a href="https://www.google.com/maps/search/?api=1&query=EV+charging+station+Coimbatore" target="_blank" class="hero-btn">Find a Station</a>
+            </div>
+        </div>
+
+        <div class="hero-image reveal">
+            <img src="images/hero.jpg" alt="EV Charging Station">
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="reveal">Our Services</h2>
+        <div class="service-grid">
+            <div class="card reveal">
+                <img src="images/fast-charge.jpg" alt="Fast Charging" loading="lazy">
+                <h3>Fast Charging</h3>
+                <p>
+                    Charge your EV up to 80% within 30 minutes using
+                    our advanced DC fast charging technology.
+                </p>
+            </div>
+            <div class="card reveal">
+                <img src="images/green-energy.jpg" alt="Green Energy" loading="lazy">
+                <h3>Green Energy</h3>
+                <p>
+                    Our charging stations operate using clean solar
+                    and renewable energy sources.
+                </p>
+            </div>
+            <div class="card reveal">
+                <img src="images/location.jpg" alt="Multiple Locations" loading="lazy">
+                <h3>Multiple Locations</h3>
+                <p>
+                    Easily locate charging stations in malls,
+                    highways, offices, and residential areas.
+                </p>
+            </div>
+            <div class="card reveal">
+                <img src="images/mobile-app.jpg" alt="Mobile Booking" loading="lazy">
+                <h3>Mobile Booking</h3>
+                <p>
+                    Reserve charging slots, monitor charging,
+                    and make secure payments through our app.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <h2 class="reveal">Charging Plans</h2>
+        <div class="price-container">
+            <div class="price-card reveal">
+                <img src="images/basic-plan.jpg" alt="Basic Plan" loading="lazy">
+                <h3>Basic Plan</h3>
+                <h1>₹199</h1>
+                <p>10 Charging Sessions</p>
+                <p>Standard Charging</p>
+                <p>Email Support</p>
+                <button>Choose Plan</button>
+            </div>
+            <div class="price-card reveal">
+                <img src="images/premium-plan.jpg" alt="Premium Plan" loading="lazy">
+                <h3>Premium Plan</h3>
+                <h1>₹499</h1>
+                <p>Unlimited Charging</p>
+                <p>Ultra Fast Charging</p>
+                <p>Priority Support</p>
+                <button>Choose Plan</button>
+            </div>
+            <div class="price-card reveal">
+                <img src="images/business-plan.jpg" alt="Business Plan" loading="lazy">
+                <h3>Business Plan</h3>
+                <h1>₹999</h1>
+                <p>Fleet Charging</p>
+                <p>Monthly Reports</p>
+                <p>Dedicated Support</p>
+                <button>Choose Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <h2 class="reveal">Why Choose GreenCharge?</h2>
+        <div class="service-grid">
+            <div class="card reveal">
+                <img src="images/safe.jpg" alt="Safe Charging" loading="lazy">
+                <h3>Safe Charging</h3>
+                <p>Advanced safety systems protect your vehicle during every charging session.</p>
+            </div>
+            <div class="card reveal">
+                <img src="images/support.jpg" alt="24/7 Support" loading="lazy">
+                <h3>24/7 Support</h3>
+                <p>Our support team is available around the clock to assist you.</p>
+            </div>
+            <div class="card reveal">
+                <img src="images/payment.jpg" alt="Digital Payments" loading="lazy">
+                <h3>Digital Payments</h3>
+                <p>Pay securely using UPI, debit cards, credit cards, or mobile wallets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2 class="reveal">Gallery</h2>
+        <div class="service-grid">
+            <img class="reveal" src="images/gallery1.jpg" alt="Gallery EV Station 1" loading="lazy">
+            <img class="reveal" src="images/gallery2.jpg" alt="Gallery EV Station 2" loading="lazy">
+            <img class="reveal" src="images/gallery3.jpg" alt="Gallery EV Station 3" loading="lazy">
+            <img class="reveal" src="images/gallery4.jpg" alt="Gallery EV Station 4" loading="lazy">
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="reveal">Contact Us</h2>
+        <div class="contact-info reveal">
+            <p><strong>Email :</strong> nivedasree1704@gmail.com</p>
+            <p><strong>Phone :</strong> +91 9047554987</p>
+            <p><strong>Location :</strong> Coimbatore, Tamil Nadu</p>
+        </div>
+
+        <br>
+
+        <form class="reveal" id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="form-message" class="toast-message">Message sent successfully!</div>
+    </section>
+
+    <footer>
+        <p>GreenCharge EV Station | Drive Green • Charge Smart • Save Nature</p>
+    </footer>
+
+    <script>
+
+
+        // Scroll Reveal Transition Effect
+        const revealElements = document.querySelectorAll('.reveal');
+
+        function checkReveal() {
+            const windowHeight = window.innerHeight;
+            const revealPoint = 100;
+
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                if (elementTop < windowHeight - revealPoint) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkReveal);
+        window.addEventListener('load', checkReveal);
+
+        // Contact Form Interactive Toast Feedback
+        const contactForm = document.getElementById('contact-form');
+        const formToast = document.getElementById('form-message');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formToast.classList.add('show');
+            contactForm.reset();
+            setTimeout(() => {
+                formToast.classList.remove('show');
+            }, 4000);
+        });
+    </script>
+</body>
+</html>
